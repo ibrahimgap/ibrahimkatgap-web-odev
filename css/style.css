@@ -1,0 +1,550 @@
+/* =========================
+   GENEL AYARLAR
+========================= */
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    linear-gradient(120deg,#00470f,#00198a,#014867);
+
+    color:white;
+    scroll-behavior:smooth;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background:#222;
+    padding:20px;
+    text-align:center;
+    box-shadow:0px 4px 15px rgba(0,0,0,0.3);
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav{
+    padding:15px;
+}
+
+nav a{
+    margin:0 10px;
+    text-decoration:none;
+    color:white;
+    padding:10px;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:rgba(255,255,255,0.2);
+    color:orange;
+    transform:scale(1.1);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1,
+.hero h2{
+    font-size:42px;
+    margin-bottom:20px;
+    text-shadow:2px 2px 8px rgba(0,0,0,0.5);
+}
+
+.hero p{
+    font-size:20px;
+    max-width:600px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn{
+    margin-top:25px;
+    padding:12px 25px;
+    background:#00c6ff;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0072ff;
+    transform:scale(1.05);
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section{
+    max-width:900px;
+    margin:auto;
+    padding:40px;
+    text-align:center;
+}
+
+/* =========================
+   FORMLAR
+========================= */
+
+form input,
+form textarea{
+    width:250px;
+    padding:8px;
+    margin:5px;
+    border-radius:6px;
+    border:none;
+}
+
+input:focus,
+textarea:focus{
+    outline:none;
+    border:2px solid #2c5364;
+}
+
+/* =========================
+   KART TASARIM
+========================= */
+
+div{
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius:15px;
+    transition:0.3s;
+    padding:15px;
+}
+
+div:hover{
+    transform:scale(1.05);
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.gallery img{
+    width:250px;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.4);
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#222;
+}
+
+footer a{
+    color:white;
+    margin:10px;
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+.dark-mode{
+    background:#111;
+    color:white;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    nav a{
+        display:block;
+        margin:5px;
+    }
+
+    .hero h1,
+    .hero h2{
+        font-size:32px;
+    }
+
+    .gallery img{
+        width:100%;
+        height:auto;
+    }
+}
+body{
+    background:
+    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    linear-gradient(120deg,#0052b1,#002a15,#0034ae);
+}
+
+
+.hero-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:20px;
+    border:3px solid white;
+    box-shadow:0 5px 15px rgba(0,0,0,0.4);
+    transition:0.3s;
+}
+
+.hero-img:hover{
+    transform:scale(1.05);
+}
+
+
+.hero-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid white;
+
+}
+
+
+.about{
+    padding:60px 20px;
+}
+
+.about-container{
+    display:flex;
+    gap:40px;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.about-img{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid white;
+    box-shadow:0 5px 20px rgba(0,0,0,0.5);
+    transition:0.3s;
+}
+
+.about-img:hover{
+    transform:scale(1.05);
+}
+
+.about-text{
+    max-width:500px;
+}
+
+.about-text h3{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.about-text p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+
+.projects{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.project-card{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+.project-card h3{
+    margin-bottom:15px;
+}
+
+.project-card a{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    background:#00c6ff;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.project-card a:hover{
+    background:#0072ff;
+}
+
+
+.blog{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.blog-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.blog-card{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.blog-card:hover{
+    transform:translateY(-10px);
+}
+
+.blog-card h3{
+    margin-bottom:15px;
+}
+
+.blog-card p{
+    line-height:1.6;
+}
+
+.blog-card span{
+    display:block;
+    margin-top:15px;
+    opacity:0.8;
+    font-size:14px;
+}
+
+
+.blog{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.blog-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:40px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.blog-card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    border-radius:18px;
+    overflow:hidden;
+    transition:0.4s;
+}
+
+.blog-card:hover{
+    transform:translateY(-12px);
+}
+
+.blog-img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.blog-content{
+    padding:25px;
+    text-align:left;
+}
+
+.blog-date{
+    font-size:14px;
+    opacity:0.7;
+}
+
+.blog-content h3{
+    margin:15px 0;
+}
+
+.blog-content p{
+    line-height:1.7;
+    opacity:0.9;
+}
+
+.blog-content a{
+    display:inline-block;
+    margin-top:15px;
+    color:#00c6ff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.blog-content a:hover{
+    color:#0072ff;
+}
+
+
+.skills{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.skills-container{
+    max-width:800px;
+    margin:auto;
+}
+
+.skill{
+    margin-bottom:25px;
+    text-align:left;
+}
+
+.skill h3{
+    margin-bottom:8px;
+}
+
+.skill-bar{
+    width:100%;
+    background:rgba(255,255,255,0.2);
+    height:12px;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.skill-fill{
+    height:100%;
+    background:linear-gradient(90deg,#00c6ff,#0072ff);
+    border-radius:10px;
+    transition:0.6s;
+}
+
+.gallery{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.gallery-item{
+    overflow:hidden;
+    border-radius:15px;
+}
+
+.gallery-item img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:0.4s;
+    cursor:pointer;
+}
+
+.gallery-item img:hover{
+    transform:scale(1.08);
+}
+
+.contact{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.contact-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:40px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.contact-info{
+    flex:1 1 300px;
+    text-align:left;
+}
+
+.contact-form{
+    flex:1 1 300px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:12px;
+    border-radius:8px;
+    border:none;
+    outline:none;
+    font-size:16px;
+}
+
+.contact-form button{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:linear-gradient(90deg,#00c6ff,#0072ff);
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.contact-form button:hover{
+    opacity:0.85;
+}
